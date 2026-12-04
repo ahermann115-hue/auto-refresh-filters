@@ -1,5 +1,5 @@
 # AutoRefresh Content Filter - Complete Blacklist
-# Generated: Thu Dec  3 23:24:03 UTC 2026
+# Generated: Fri Dec  4 12:39:06 UTC 2026
 # Total domains: 615024
 # Sources:
 # 1. StevenBlack/hosts (fakenews-gambling-porn)
